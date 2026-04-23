@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Dashboard Demo</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Blog Dashboard Demo</h1>
+      <p>Creative analytics dashboard mock for your Blog API project.</p>
+
+      <div class="stats">
+        <article class="card">
+          <h2 id="postCount">0</h2>
+          <p>Total Posts</p>
+        </article>
+        <article class="card">
+          <h2 id="publishedCount">0</h2>
+          <p>Published</p>
+        </article>
+        <article class="card">
+          <h2 id="draftCount">0</h2>
+          <p>Drafts</p>
+        </article>
+      </div>
+
+      <section class="chart-card">
+        <h3>Posts by Status</h3>
+        <div class="chart-row">
+          <span>Published</span>
+          <div class="chart-track"><div id="publishedBar" class="chart-fill"></div></div>
+        </div>
+        <div class="chart-row">
+          <span>Draft</span>
+          <div class="chart-track"><div id="draftBar" class="chart-fill draft"></div></div>
+        </div>
+      </section>
+
+      <section id="postList" class="post-list"></section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
